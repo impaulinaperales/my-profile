@@ -1,0 +1,77 @@
+/* GLOBAL STYLE */
+body {
+    background-color: rgb(230,230,230);
+    color: rgb(30,30,30);
+    font-family: Helvetica, sans-serif;
+    margin: 0;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 700px;
+    margin: 40px auto;
+}
+
+/* TITLES */
+h1 {
+    font-weight: 700;
+    font-size: 32px;
+}
+
+h2 {
+    font-weight: lighter;
+    font-size: 24px;
+}
+
+/* CARDS (white boxes) */
+.card-white {
+    background: white;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* CENTER TEXT */
+.text-center {
+    text-align: center;
+}
+
+/* ROUND IMAGE */
+.img-circle {
+    border-radius: 50%;
+}
+
+/* BUTTON STYLE */
+.btn-blue {
+    display: inline-block;
+    background-color: #6c63ff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.btn-blue:hover {
+    background-color: #5547f0;
+    color: white;
+}
+
+/* SOCIAL ICON LIST */
+.list-inline {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 20px;
+}
+
+.list-inline > li {
+    display: inline;
+    padding: 0px 20px;
+    font-size: 30px;
+}
+
+/* SPACE BETWEEN PARAGRAPH AND BUTTON */
+.spaced-text {
+    margin-bottom: 20px;
+}
